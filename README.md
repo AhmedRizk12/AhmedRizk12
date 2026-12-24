@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:6D28D9&height=175&section=header&text=Ahmed%20Rizk&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Lighting%20Engineer%20%E2%80%A2%20Embedded%20Systems%20%26%20Electronics%20%E2%80%A2%20AI%20Automation&descAlignY=62&descSize=17" alt="Ahmed Rizk Header" />
+<img width="100%" src="assets/header_banner.gif" alt="Ahmed Rizk — Lighting Engineer, Embedded Systems & Electronics" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/AhmedRizk12">
@@ -93,5 +93,5 @@ I'm **Ahmed Rizk**, an engineer working across **Lighting Engineering**, **Embed
 ---
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:0E7490,100:0D1117&height=85&section=footer" alt="Footer Wave" />
+  <img width="100%" src="assets/footer_wave.png" alt="Footer" />
 </div>
