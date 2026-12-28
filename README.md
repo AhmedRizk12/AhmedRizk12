@@ -79,16 +79,29 @@ I'm **Ahmed Rizk**, an engineer working across **Lighting Engineering**, **Embed
 
 ---
 
-### 📊 GitHub Activity
+### 📊 GitHub Activity & Core Languages
+
+<div align="center">
+  <p><strong>Primary Expertise:</strong></p>
+  <img src="https://img.shields.io/badge/C-Core%20Expertise-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Core Expertise" />
+  <img src="https://img.shields.io/badge/C%2B%2B-Core%20Expertise-004482?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ Core Expertise" />
+  <img src="https://img.shields.io/badge/Embedded%20C-Firmware-1E293B?style=for-the-badge&logoColor=38BDF8" alt="Embedded C" />
+  <br/>
+  <img src="https://img.shields.io/badge/Rust-Desktop%20Tools-181824?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-Automation-181824?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/Dart%20%2F%20Flutter-Mobile-181824?style=for-the-badge&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AhmedRizk12&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedRizk12&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmedRizk12&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8" alt="GitHub Streak" height="165" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmedRizk12&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <sub>Note: Most production <b>C / C++ / Embedded C</b> firmware projects are private/offline; public repositories mainly reflect desktop & mobile automation tools.</sub>
+</p>
 
 ---
 
