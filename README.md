@@ -95,7 +95,7 @@ I'm **Ahmed Rizk**, an engineer working across **Lighting Engineering**, **Embed
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=AhmedRizk12&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0D1117&title_color=38BDF8&icon_color=A855F7" alt="GitHub Stats" height="165" />
+  <img src="assets/github_stats.svg" alt="GitHub Stats" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmedRizk12&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8" alt="GitHub Streak" height="165" />
 </div>
 
